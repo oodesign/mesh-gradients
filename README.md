@@ -6,7 +6,7 @@
 
 Create awesome mesh gradients right inside of Sketch!
 
-Please find all the details on <a href="https://www.meshgradients.com">meshgradients.com</a>.
+Please find all the details on <a href="https://meshgradients.com/sketch/">meshgradients.com/sketch</a>.
 
 <br/><br/>
 
